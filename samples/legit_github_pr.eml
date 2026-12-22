@@ -1,0 +1,11 @@
+From: "GitHub" <notifications@github.com>
+To: buzan61@users.noreply.github.com
+Reply-To: noreply@github.com
+Subject: [Buzan61/win-ad-hunter] Pull request #4 merged: Add XML parser tests
+Authentication-Results: mx.company.com; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Merged pull request #4 into main.
+All pytest unit tests and lint checks completed cleanly in CI.
+View details on GitHub: https://github.com/Buzan61/win-ad-hunter/pull/4

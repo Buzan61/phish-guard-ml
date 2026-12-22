@@ -1,0 +1,21 @@
+From: "Accounts Payable" <billing@vendor-remit-check.top>
+To: finance@company.com
+Reply-To: ap.urgent99@gmail.com
+Subject: Final Notice: Overdue Invoice #INV-9021 - Update Bank Details
+Authentication-Results: mx.company.com; spf=softfail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="boundary-bec-01"
+
+--boundary-bec-01
+Content-Type: text/plain; charset="utf-8"
+
+Our corporate bank routing number has changed.
+Please process the urgent wire transfer for the overdue invoice attached today and reply with confirmation.
+
+--boundary-bec-01
+Content-Type: text/html; name="Overdue_Invoice_9021.html"
+Content-Disposition: attachment; filename="Overdue_Invoice_9021.html"
+
+<html><body><p>Simulated harmless HTML attachment fixture.</p></body></html>
+
+--boundary-bec-01--

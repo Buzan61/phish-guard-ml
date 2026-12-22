@@ -1,0 +1,28 @@
+From: "Microsoft 365 Security" <alerts@micros0ft-support.xyz>
+To: employee@company.com
+Reply-To: harvest-desk@verify-mail-now.top
+Return-Path: <bounce@verify-mail-now.top>
+Subject: URGENT: Your Microsoft 365 account will be suspended within 24 hours
+Authentication-Results: mx.company.com; spf=fail smtp.mailfrom=verify-mail-now.top; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="boundary-phish-01"
+
+--boundary-phish-01
+Content-Type: text/plain; charset="utf-8"
+
+We detected an unauthorized sign-in attempt on your Microsoft 365 mailbox.
+Verify your account immediately or your password and access will be suspended within 24 hours.
+Visit https://login.microsoft.com to confirm your identity.
+
+--boundary-phish-01
+Content-Type: text/html; charset="utf-8"
+
+<html>
+  <body>
+    <p>We detected an <strong>unauthorized sign-in</strong> on your Microsoft 365 account.</p>
+    <p>Please verify within 24 hours using the secure portal:</p>
+    <p><a href="https://micros0ft-auth-portal.xyz/sso/login">https://login.microsoft.com/auth</a></p>
+  </body>
+</html>
+
+--boundary-phish-01--
